@@ -1,0 +1,67 @@
+{
+    "1": {
+        "nombre": "Bulbasaur",
+        "tipo": [
+            "Planta",
+            "Veneno"
+        ],
+        "nivel": 5,
+        "habilidad": "Piel verde",
+        "movimientos": [
+            "Placaje",
+            "Gruñido",
+            "Arañazo",
+            "Látigo"
+        ],
+        "ataque": 10,
+        "defensa": 5
+    },
+    "4": {
+        "nombre": "Charmander",
+        "tipo": [
+            "Fuego"
+        ],
+        "nivel": 5,
+        "habilidad": "Piel roja",
+        "movimientos": [
+            "Placaje",
+            "Gruñido",
+            "Arañazo",
+            "Látigo"
+        ],
+        "ataque": 10,
+        "defensa": 5
+    },
+    "7": {
+        "nombre": "Squirtle",
+        "tipo": [
+            "Agua"
+        ],
+        "nivel": 5,
+        "habilidad": "Piel azul",
+        "movimientos": [
+            "Placaje",
+            "Gruñido",
+            "Arañazo",
+            "Látigo"
+        ],
+        "ataque": 10,
+        "defensa": 5
+    },
+    "25": {
+        "nombre": "Pikachu",
+        "tipo": [
+            "Eléctrico"
+        ],
+        "nivel": 10,
+        "habilidad": "Electricidad estática",
+        "movimientos": [
+            "Impactrueno",
+            "Gruñido",
+            "Cola Férrea",
+            "Rayo"
+        ],
+        "ataque": 50,
+        "defensa": 40
+    }
+}
